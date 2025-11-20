@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+
+spring:
+  application:
+    name: mydemo
+  dashscope:
+    api-key: sk-b5d286495d13450bae18502857d2c056
+    base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
