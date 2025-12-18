@@ -63,7 +63,7 @@ public class SenController {
 
         // 将这个流量控制规则添加到规则列表中
         rules.add(rule);
-
+        
         // 加载这些规则到FlowRuleManager中，使其生效
         FlowRuleManager.loadRules(rules);
     }
